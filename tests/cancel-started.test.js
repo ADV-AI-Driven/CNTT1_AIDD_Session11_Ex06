@@ -53,9 +53,9 @@ test('hủy lịch đã bắt đầu trong ngày hôm nay bị từ chối 409',
 });
 
 test('hủy các buổi còn lại chỉ hủy những buổi chưa bắt đầu', async () => {
-  const weekAgo = addLocalDays(-7);
+  const sixDaysAgo = addLocalDays(-6);
   const created = await app.book({
-    date: weekAgo,
+    date: sixDaysAgo,
     title: 'Chuỗi qua hiện tại',
     startTime: '09:00',
     endTime: '10:00',
